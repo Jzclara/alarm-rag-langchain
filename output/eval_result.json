@@ -1,0 +1,117 @@
+[
+  {
+    "alarm_text": "主给水压力高高报警",
+    "severity_expected": "Critical",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "Critical",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "High",
+    "llm_suggestion": "立即检查主给水系统，排查压力异常升高的原因，并采取相应措施防止进一步恶化。",
+    "llm_evidence": "告警文本：主给水压力高高报警\n实测数值：1.82\n阈值设定：1.5\n偏差百分比（已算好，直接使用）：21.3%\n单位：MPa"
+  },
+  {
+    "alarm_text": "蒸汽发生器水位低低报警",
+    "severity_expected": "Critical",
+    "alarm_type_expected": "safety_related",
+    "rule_severity": "Critical",
+    "rule_alarm_type": "safety_related",
+    "llm_severity": "High",
+    "llm_suggestion": "立即检查并修复疏水阀故障，确保给水流量达到设定值。",
+    "llm_evidence": "告警文本：蒸汽发生器水位低低报警\n实测数值：19.0\n阈值设定：25.0\n偏差百分比：24.0%"
+  },
+  {
+    "alarm_text": "主给水压力高报警",
+    "severity_expected": "High",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "High",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "High",
+    "llm_suggestion": "立即检查主给水系统，确保压力在安全范围内，并排查可能的原因如阀门堵塞或泄漏。",
+    "llm_evidence": {
+      "告警状态": "active",
+      "实测数值": "1.66",
+      "阈值设定": "1.5",
+      "偏差百分比": "10.7%"
+    }
+  },
+  {
+    "alarm_text": "给水流量高报警",
+    "severity_expected": "High",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "High",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "High",
+    "llm_suggestion": "立即手动将冷却水泵切换至高速挡运行，并检查是否有阀门误关情况，同时应对管路滤网进行差压检查。",
+    "llm_evidence": {
+      "告警状态": "active",
+      "实测数值": "112.0",
+      "阈值设定": "100.0",
+      "偏差百分比": "12.0%"
+    }
+  },
+  {
+    "alarm_text": "蒸汽发生器水位低报警",
+    "severity_expected": "High",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "High",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "Medium",
+    "llm_suggestion": "立即检查并修复疏水阀故障，确保给水流量达到设定值。",
+    "llm_evidence": "实测数值：22.0，阈值设定：25.0，偏差百分比：12.0%，告警状态：active"
+  },
+  {
+    "alarm_text": "主给水压力高报警",
+    "severity_expected": "Medium",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "Medium",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "Medium",
+    "llm_suggestion": "及时检查主给水管路是否存在泄漏或堵塞，并采取措施防止物料夹带加剧。",
+    "llm_evidence": "实测数值：1.53，阈值设定：1.5，偏差百分比：2.0%，告警状态：active"
+  },
+  {
+    "alarm_text": "蒸汽发生器水位低报警",
+    "severity_expected": "Medium",
+    "alarm_type_expected": "process_deviation",
+    "rule_severity": "Medium",
+    "rule_alarm_type": "process_deviation",
+    "llm_severity": "Medium",
+    "llm_suggestion": "建议立即检查蒸汽发生器的进水情况，确保给水流量满足要求，并对疏水阀等设备进行故障排查，以防止液位进一步下降。",
+    "llm_evidence": "实测数值：24.0，阈值设定：25.0，偏差百分比：4.0%，告警状态：active"
+  },
+  {
+    "alarm_text": "给水调节阀卡涩告警",
+    "severity_expected": "Medium",
+    "alarm_type_expected": "equipment_fault",
+    "rule_severity": "Medium",
+    "rule_alarm_type": "equipment_fault",
+    "llm_severity": "Medium",
+    "llm_suggestion": "立即启动管段阀门隔离程序，关闭泄漏管段上下游干线截止阀，并通知管道维护团队携带检漏仪及开挖设备赶赴可疑泄漏位置进行精确定位。",
+    "llm_evidence": {
+      "告警状态": "active",
+      "实测数值": "52.0",
+      "阈值设定": "50.0",
+      "偏差百分比": "4.0%"
+    }
+  },
+  {
+    "alarm_text": "给水调节阀开度异常已恢复",
+    "severity_expected": "Low",
+    "alarm_type_expected": "equipment_fault",
+    "rule_severity": "Low",
+    "rule_alarm_type": "equipment_fault",
+    "llm_severity": "Low",
+    "llm_suggestion": "继续监控给水调节阀开度，并定期进行状态检查。",
+    "llm_evidence": "告警状态为clear，实测数值为48.0%，阈值设定为50.0%，偏差百分比为4.0%，未达到High或Critical的判定标准。"
+  },
+  {
+    "alarm_text": "水位变送器信号丢失",
+    "severity_expected": "High",
+    "alarm_type_expected": "instrument_fault",
+    "rule_severity": "High",
+    "rule_alarm_type": "instrument_fault",
+    "llm_severity": "Low",
+    "llm_suggestion": "检查水位变送器及其连接线路，确保其正常工作。",
+    "llm_evidence": "实测数值：nan，阈值设定：25.0，偏差百分比：数值缺失"
+  }
+]

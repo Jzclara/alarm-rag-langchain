@@ -1,0 +1,12 @@
+alarm_id,timestamp,device,alarm_text,value,unit,setpoint,status,alarm_type_expected,severity_expected
+
+A0001,2026-03-15T09:10:00,Pump-07,主给水压力高高报警,1.82,MPa,1.50,active,process_deviation,Critical
+A0002,2026-03-15T09:12:00,SG-01,蒸汽发生器水位低低报警,19.0,%,25.0,active,safety_related,Critical
+A0003,2026-03-15T09:15:00,Pump-08,主给水压力高报警,1.66,MPa,1.50,active,process_deviation,High
+A0004,2026-03-15T09:18:00,FW-Line-2,给水流量高报警,112.0,t/h,100.0,active,process_deviation,High
+A0005,2026-03-15T09:21:00,SG-02,蒸汽发生器水位低报警,22.0,%,25.0,active,process_deviation,High
+A0006,2026-03-15T09:24:00,Pump-09,主给水压力高报警,1.53,MPa,1.50,active,process_deviation,Medium
+A0007,2026-03-15T09:27:00,SG-03,蒸汽发生器水位低报警,24.0,%,25.0,active,process_deviation,Medium
+A0008,2026-03-15T09:30:00,Valve-03,给水调节阀卡涩告警,52.0,%,50.0,active,equipment_fault,Medium
+A0009,2026-03-15T09:33:00,Valve-02,给水调节阀开度异常已恢复,48.0,%,50.0,clear,equipment_fault,Low
+A0010,2026-03-15T09:36:00,LT-101,水位变送器信号丢失,,%,25.0,active,instrument_fault,High
