@@ -1,9 +1,12 @@
 import sys
 import os
+from dotenv import load_dotenv
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+load_dotenv()
+
 from langchain_openai import ChatOpenAI
-from langchain.agents import create_agent
+from langchain.agents import create_react_agent
 
 
 from retriever import knowledge_base_tool
@@ -13,7 +16,7 @@ from rule_engine import rule_engine_tool
 llm = ChatOpenAI(
     model="hunyuan-turbo",
     base_url="https://api.hunyuan.cloud.tencent.com/v1",
-    api_key="sk-3Zb63kZs5u3DPKhpRlKddiWlNFWAr0gELJJfeH8XexydnI1c",
+    api_key=os.getenv("HUNYUAN_API_KEY"),
     temperature=0
 )
 
@@ -21,7 +24,7 @@ llm = ChatOpenAI(
 tools = [knowledge_base_tool, rule_engine_tool]
 
 # 创建 Agent
-agent_executor = create_agent(
+agent_executor = create_react_agent(
     llm,
     tools,
     system_prompt="你是一名能源行业告警分析专家。请先用规则引擎判断等级，再查询知识库获取处置建议，最后综合输出JSON格式，包含：severity、suggestion、evidence 三个字段。"

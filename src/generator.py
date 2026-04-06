@@ -1,6 +1,10 @@
+import os
+from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 from langchain_core.output_parsers import JsonOutputParser
+
+load_dotenv()
 
 prompt = ChatPromptTemplate([
     ("system", """你是一名能源行业告警分析专家。
@@ -41,7 +45,7 @@ prompt = ChatPromptTemplate([
 llm = ChatOpenAI(
     model="hunyuan-lite",
     base_url="https://api.hunyuan.cloud.tencent.com/v1",
-    api_key="sk-3Zb63kZs5u3DPKhpRlKddiWlNFWAr0gELJJfeH8XexydnI1c",
+    api_key=os.getenv("HUNYUAN_API_KEY"),
     temperature=0
 )
 
